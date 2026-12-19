@@ -10,7 +10,7 @@
 
 ## `> whoami`
 
-CEO and founder running two companies from Dhaka, Bangladesh. I like building things that connect people, factories and software.
+CEO and founder running two companies from Dhaka, Bangladesh. I build with TypeScript and Next.js, run a self-hosted home lab, and tinker with AI chatbots, dashboards and automation.
 
 ## `> companies`
 
@@ -27,7 +27,9 @@ CEO and founder running two companies from Dhaka, Bangladesh. I like building th
 ![TypeScript](https://img.shields.io/badge/TypeScript-0a0014?style=for-the-badge&logo=typescript&logoColor=ff2bd6)
 ![Python](https://img.shields.io/badge/Python-0a0014?style=for-the-badge&logo=python&logoColor=8a5cff)
 ![Bun](https://img.shields.io/badge/Bun-0a0014?style=for-the-badge&logo=bun&logoColor=00f0ff)
+![Go](https://img.shields.io/badge/Go-0a0014?style=for-the-badge&logo=go&logoColor=00f0ff)
 ![Docker](https://img.shields.io/badge/Docker-0a0014?style=for-the-badge&logo=docker&logoColor=ff2bd6)
+![Shell](https://img.shields.io/badge/Shell-0a0014?style=for-the-badge&logo=gnubash&logoColor=00f0ff)
 ![Linux](https://img.shields.io/badge/Linux-0a0014?style=for-the-badge&logo=linux&logoColor=8a5cff)
 
 </div>
